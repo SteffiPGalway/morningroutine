@@ -2,8 +2,6 @@
 
 A Python-based voice assistant that provides weather updates, news, calendar events, and Spotify music playback, all controlled via voice commands in German.
 
----
-
 ## Features
 
 - Weather information with German translations
@@ -12,8 +10,6 @@ A Python-based voice assistant that provides weather updates, news, calendar eve
 - Spotify playlist playback control
 - Voice recognition using Whisper and microphone input
 - Text-to-speech output in German
-
----
 
 ## Setup
 
@@ -61,7 +57,7 @@ A Python-based voice assistant that provides weather updates, news, calendar eve
 
 ## Acknowledgments
 
-Uses Whisper for speech recognition
-Weather data from OpenWeatherMap
-News from 20min RSS feed
-Spotify API for music playback
+- Uses Whisper for speech recognition
+- Weather data from OpenWeatherMap
+- News from 20min RSS feed
+- Spotify API for music playback
